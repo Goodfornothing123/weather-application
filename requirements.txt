@@ -1,0 +1,7 @@
+streamlit
+customtkinter
+Pillow
+darkdetect
+pandas
+numpy
+altair
